@@ -1400,6 +1400,27 @@ a.vd-zb:hover img{opacity:.7}a.vd-zb:hover .zc b{color:#fff}
 .sdt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px;padding:9px 14px;border:1px solid var(--or);border-radius:12px;font-size:14px}.sdt b{font:700 24px "Barlow Condensed",sans-serif;color:var(--or)}
 .cres .big div{border-radius:10px}
 .sdb .big div:nth-child(odd):last-child{grid-column:1/-1}
+/* RSP-1225 wide screens: the frame grows with the screen instead of shrinking */
+@media(min-width:1400px){
+.wrap{max-width:min(1760px,92vw);padding-left:16px;padding-right:16px}
+.gsec p,.gsec ul,.gnote,.gsh,.gqt,.glcap{max-width:960px}
+.gtldr,.gtbl,.gcards,.gmaps,.grw,.gtd,.grt,.gwk,.gdc,.sksrc,.skg,.gcores,.gtier,.gdir,.gmat,.gimgs,.gmods,.skmods,.gitems,.steps,.costs,.augt,.pmap,.glt,.schq,.gkv,.gikey{max-width:none}
+.gcheck{max-width:none!important}
+/* footer line up with the frame */
+.cpy{max-width:min(1760px,92vw)!important;padding-left:16px!important;padding-right:16px!important}
+.cv-g{grid-template-columns:150px minmax(0,540px) minmax(0,1fr)}
+}
+/* phones and touch screens: controls that a finger can hit, no iOS zoom on focus, readable small text */
+@media(max-width:700px),(pointer:coarse){
+#vcalc input[type=number],#vcalc input[type=text],#tc_in input,.cv-d select,.cv-d .bcard input:not([type=range]):not([type=checkbox]){min-height:40px;font-size:16px}
+#vdb input,#vdb select,#vcalc select,.schq input,.mp-side input{font-size:16px}
+#vcalc input[type=checkbox],#vbuilds input[type=checkbox]{width:22px;height:22px;flex:none}
+#vcalc input[type=range]{min-height:34px}
+.fxpm{min-height:36px;font-size:12px}
+.mp-all button,.mp-li{min-height:40px}
+.fxext,.fxk,.fxnp,.cg small,.srow small,.fxi small,#bstats small,#vcalc label small,.cores small,.fxgs span,.vd-m small,.vd-tab small,.vd-ck small,.vd-tag,.vd-mkb,.mp-tab small,.mp-cg h5,.sxp,.msrc .sch,.msrc .sor,.xpb span,.bcat,.bty,.btal,.gasn,.glt-i i,.glt-i span,.glt-i em,.tct td small,.tct td.tn small,.tct td.n small,.tct td small em,.tct .tg{font-size:12px!important}
+.tcwt i{font-size:11px!important}
+}
 </style>
 
 <div class="wrap">
