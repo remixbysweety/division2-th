@@ -2,7 +2,7 @@
 <html lang="th">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rxnn79uEKgxMKMlsgnWExgidO7UYBq7MinaE4e9ISsM=' 'sha256-C3s9S/wSRKfXstArAJHC+prO54w/N7/8Y1v4odvTWzQ=' 'sha256-hQU3sQ5RNluRvQh/bbfD/yDei6vOHDSieEYCzOOalfE=' 'sha256-GZKTBYb6i3U1nWFuQ60UKvQZNRxHaAzeJ6bTprJJ2qU=' 'sha256-a94WJRuSViQSZdgpqtD+hAZfaHkmF/ASNtX2Ya1ysrw=' 'sha256-Q271Xeno9rhgyVuuzsrAiiO8go0M1bkMN/4tcVmeCFc=' 'sha256-cjPb7F19x4OlKfpatuGWUELLn18BtFhts8WCporzvfs=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: blob: https://cdn.discordapp.com https://media.discordapp.net https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; connect-src 'self' https://d2-calc.remixbysweety.workers.dev https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-w71D0ny2IfmaiehyF8Ic6G3VVTaBJF+XV7WjRTFJtxE=' 'sha256-rxnn79uEKgxMKMlsgnWExgidO7UYBq7MinaE4e9ISsM=' 'sha256-C3s9S/wSRKfXstArAJHC+prO54w/N7/8Y1v4odvTWzQ=' 'sha256-hQU3sQ5RNluRvQh/bbfD/yDei6vOHDSieEYCzOOalfE=' 'sha256-GZKTBYb6i3U1nWFuQ60UKvQZNRxHaAzeJ6bTprJJ2qU=' 'sha256-a94WJRuSViQSZdgpqtD+hAZfaHkmF/ASNtX2Ya1ysrw=' 'sha256-Q271Xeno9rhgyVuuzsrAiiO8go0M1bkMN/4tcVmeCFc=' 'sha256-cjPb7F19x4OlKfpatuGWUELLn18BtFhts8WCporzvfs=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: blob: https://cdn.discordapp.com https://media.discordapp.net https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; connect-src 'self' https://d2-calc.remixbysweety.workers.dev https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>try{if(localStorage.getItem('d2lang')==='en')location.replace('en.html'+location.search+location.hash)}catch(e){}</script>
 <meta name="description" content="ฐานข้อมูลไอเท็ม คู่มือ เครื่องคำนวณดาเมจ และเนื้อเรื่อง The Division 2 ภาษาไทย">
@@ -1400,7 +1400,7 @@ a.vd-zb:hover img{opacity:.7}a.vd-zb:hover .zc b{color:#fff}
 .sdt{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px;padding:9px 14px;border:1px solid var(--or);border-radius:12px;font-size:14px}.sdt b{font:700 24px "Barlow Condensed",sans-serif;color:var(--or)}
 .cres .big div{border-radius:10px}
 .sdb .big div:nth-child(odd):last-child{grid-column:1/-1}
-/* RSP-1225 wide screens: the frame grows with the screen instead of shrinking */
+/* RSP-1225 v3 wide screens: the frame grows with the screen instead of shrinking */
 @media(min-width:1400px){
 .wrap{max-width:min(1760px,92vw);padding-left:16px;padding-right:16px}
 .gsec p,.gsec ul,.gnote,.gsh,.gqt,.glcap{max-width:960px}
@@ -1419,7 +1419,15 @@ a.vd-zb:hover img{opacity:.7}a.vd-zb:hover .zc b{color:#fff}
 .fxpm{min-height:36px;font-size:12px}
 .mp-all button,.mp-li{min-height:40px}
 .fxext,.fxk,.fxnp,.cg small,.srow small,.fxi small,#bstats small,#vcalc label small,.cores small,.fxgs span,.vd-m small,.vd-tab small,.vd-ck small,.vd-tag,.vd-mkb,.mp-tab small,.mp-cg h5,.sxp,.msrc .sch,.msrc .sor,.xpb span,.bcat,.bty,.btal,.gasn,.glt-i i,.glt-i span,.glt-i em,.tct td small,.tct td.tn small,.tct td.n small,.tct td small em,.tct .tg{font-size:12px!important}
-.tcwt i{font-size:11px!important}
+#bstats .cores small{font-size:11px!important;text-wrap:balance}
+.tcwt i{font-size:10.5px!important}
+.tct .tcwt{contain:inline-size}
+.tct .tcwt i.all,.tct .tcwt i.nx{flex:0 1 auto;max-width:100%;gap:2px;padding:2px 5px;white-space:nowrap}
+.tct .tcwt i.all .wti{width:15px;flex:0 1 15px;min-width:0}
+#bstats .srow>span{flex:0 0 auto;max-width:62%}
+#vdb select,#tc_sort{-webkit-appearance:none;appearance:none;border-radius:0;padding-right:30px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%2393a0ad' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center}
+.navd{transition:transform .25s,opacity .2s}
+.navd.nvhide{transform:translateY(calc(100% + 40px));opacity:0;pointer-events:none}.navd.nvhide>*{pointer-events:none}
 }
 </style>
 
@@ -1608,5 +1616,6 @@ a.vd-zb:hover img{opacity:.7}a.vd-zb:hover .zc b{color:#fff}
 </script>
 <script>(()=>{const e=e=>!!(e&&e.closest&&e.closest("input,textarea,select,[contenteditable]")),t=e=>e.target&&3===e.target.nodeType?e.target.parentElement:e.target,n=document.createElement("style");n.textContent='body{-webkit-user-select:none;user-select:none}input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:text}\nimg,svg,canvas{-webkit-touch-callout:none;-webkit-user-drag:none}\n#d2ng{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:9001;max-width:min(92vw,520px);padding:10px 16px;background:#141b22;border:1px solid #26303c;border-left:3px solid #f26b1d;color:#e9edf1;font-size:15px;line-height:1.6;box-shadow:0 6px 20px #0009}\n@media print{body>*{display:none!important}body::before{content:"Division 2 By Re-MIX · ไม่อนุญาตให้พิมพ์หรือบันทึกเนื้อหา · remixbysweety.github.io/division2-th";display:block;padding:40px;color:#000;font-size:18px}}',document.head.appendChild(n);let o=0;function i(){let e=document.getElementById("d2ng");e||(e=document.createElement("div"),e.id="d2ng",e.setAttribute("role","status"),document.body.appendChild(e)),e.hidden=!1,e.textContent="เว็บนี้ไม่อนุญาตให้คัดลอกหรือจับภาพเนื้อหา ท่านแชร์เป็นลิงก์แทนได้",clearTimeout(o),o=setTimeout(()=>e.hidden=!0,2600)}const d=n=>{e(t(n))||(n.preventDefault(),"dragstart"!==n.type&&i())};for(const e of["copy","cut","dragstart"])document.addEventListener(e,d,!0);document.addEventListener("contextmenu",n=>{const o=t(n);e(o)||o&&o.closest&&o.closest("a[href]")&&!/^(IMG|CANVAS)$/.test(o.tagName)||(n.preventDefault(),"touch"!==n.pointerType&&i())},!0),document.addEventListener("keydown",n=>{if(!n.ctrlKey&&!n.metaKey||n.altKey)return;const o=n.code;"KeyP"===o||"KeyS"===o?(n.preventDefault(),i()):"KeyA"!==o||e(t(n))||n.preventDefault()},!0),document.addEventListener("keyup",e=>{if("PrintScreen"===e.key){i();try{navigator.clipboard.writeText("Division 2 By Re-MIX: https://remixbysweety.github.io/division2-th/").catch(()=>{})}catch(e){}}},!0)})();
 </script>
+<script>(()=>{const q=matchMedia('(max-width:700px),(pointer:coarse)');let y=scrollY,f=0;addEventListener('scroll',()=>{if(f)return;f=1;requestAnimationFrame(()=>{f=0;const d=document.getElementById('navd');if(!d)return;const n=Math.max(0,scrollY),end=n+innerHeight>=document.documentElement.scrollHeight-40;if(!q.matches||n<200||end||d.querySelector('[aria-expanded=true]')||d.contains(document.activeElement)&&document.activeElement.matches(':focus-visible')){d.classList.remove('nvhide');y=n;return}if(n>y+8){d.classList.add('nvhide');y=n}else if(n<y-8){d.classList.remove('nvhide');y=n}})},{passive:true})})();</script>
 </body>
 </html>
